@@ -1,0 +1,7 @@
+tpvbar.properties
+*.bak
+target/
+.idea/
+.vscode/
+.github/
+Copiar en TPV/*.jar

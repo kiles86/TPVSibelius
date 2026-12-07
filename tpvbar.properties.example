@@ -1,0 +1,5 @@
+db.host=localhost
+db.port=3306
+db.database=tpvbar
+db.user=root
+db.password=
